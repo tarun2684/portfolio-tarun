@@ -191,8 +191,8 @@ export default function Home() {
       >
         <Shader className="h-full w-full">
           <Swirl
-            colorA="#1275d8"
-            colorB="#e19136"
+            colorA="#00ff88"
+            colorB="#003322"
             speed={0.8}
             detail={0.8}
             blend={50}
@@ -204,11 +204,11 @@ export default function Home() {
             fineY={40}
           />
           <ChromaFlow
-            baseColor="#0066ff"
-            upColor="#0066ff"
-            downColor="#d1d1d1"
-            leftColor="#e19136"
-            rightColor="#e19136"
+            baseColor="#00cc66"
+            upColor="#00cc66"
+            downColor="#001a0f"
+            leftColor="#00ff88"
+            rightColor="#00ff88"
             intensity={0.9}
             radius={1.8}
             momentum={25}
